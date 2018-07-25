@@ -41,7 +41,7 @@ Next!
 
 ## Updating Components
 
-Now this is where it gets serious. We need to be able to change the values of our components some how and if we do it like this:
+Now this is where it gets serious. We need to be able to change the values of our components somehow and if we do it like this:
 ```c#
 /* Create component and add it to entity */
 Position pos = new Position(0, 0);
@@ -55,7 +55,7 @@ Everything will be broken and you'll be sad. We'll get into _why_ later but for 
 pos.X = 300;                 // Ya got this part right!
 entity.UpdateComponent(pos)  // Ya forgot this part ya dingus.
 ```
-This will tell the entity and its friends that you made some changes to the Position component and they should react accordingly. But with this way it's pretty easy to forget to call the UpdateComponent function so I've been kind enoug to add some others! You're welcome.
+This will tell the entity and its friends that you made some changes to the Position component and they should react accordingly. But with this way it's pretty easy to forget to call the UpdateComponent function so I've been kind enough to add some others! You're welcome.
 
 Here's another one:
 ```c#
