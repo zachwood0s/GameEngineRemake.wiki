@@ -4,6 +4,7 @@
 **[[ECS|ECS Home]]**
 - [[Entities]]
 - [[Components]]
+- [[Groups]]
 - [[Systems]]
 - [[Scenes]]
 
