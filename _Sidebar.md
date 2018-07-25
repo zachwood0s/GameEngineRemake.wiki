@@ -4,8 +4,8 @@
 **[[ECS|ECS Home]]**
 - [[Entities]]
 - [[Systems]]
-- Components
-- Scenes
+- [[Components]]
+- [[Scenes]]
 
 **Game Core**
 - Systems
