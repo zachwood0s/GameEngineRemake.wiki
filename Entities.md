@@ -88,4 +88,4 @@ You can also check to see if an entity has a component by using the, you guessed
 bool doesHas = entity.HasComponent<Position>();
 ```
 Cool.
-There's also a bunch of methods for checking if an entity is a _Match_ but we'll get into that later. This was pretty much the basics of entities. Congrats! You made it through the first of many horribly written wiki articles!
+There's also a bunch of methods for checking if an entity is a _Match_ but we'll get into that later. This was pretty much the basics of entities. Congrats! You made it through the first of many horribly written wiki articles! Onto [[components]]!
