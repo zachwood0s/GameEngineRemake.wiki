@@ -2,10 +2,10 @@
 - Home
 - Intro
 
-**ECS**
+**[[ECS|ECS Home]]**
+- [[Entities|Entities]]
 - Systems
 - Components
-- Entities
 - Scenes
 
 **Game Core**
