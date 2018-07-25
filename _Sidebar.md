@@ -3,8 +3,8 @@
 
 **[[ECS|ECS Home]]**
 - [[Entities]]
-- [[Systems]]
 - [[Components]]
+- [[Systems]]
 - [[Scenes]]
 
 **Game Core**
