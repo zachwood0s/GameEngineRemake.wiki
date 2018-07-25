@@ -15,4 +15,4 @@ So that's an extremely basic component. It has a X, a Y and can be added to an e
 ```c#
 entity.With<Position>()
 ```
-Do you remember what type of interface I said the component needed to inherit? Oh you do? Okay cool so we can just skip this part. If you don't remember, don't worry! That entity page is still there and you can view it all you want! I'm not gonna spell it all out for you ya lazy piece of garbage. Okay, on to systems!
+Do you remember what type of interface I said the component needed to inherit? Oh you do? Okay cool so we can just skip this part. If you don't remember, don't worry! That entity page is still there and you can view it all you want! I'm not gonna spell it all out for you ya lazy piece of garbage. Okay, on to [[systems|Groups]]!
