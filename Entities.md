@@ -19,7 +19,7 @@ Position pos = new Position(10, 20);
 entity.With(pos);
 ```
 
-Now our entity has a position. Cool. Now what if we knew that our position component had a SetDefault function because it implemented the IComponentHasDefault interface? Well we could do this an arguably cleaner way.
+Now our entity has a position. Cool. Now what if we knew that our position component had a SetDefault function because it implemented the **IComponentHasDefault** interface? Well we could do this an arguably cleaner way.
 ```c#
 entity.With<Position>();
 ```
