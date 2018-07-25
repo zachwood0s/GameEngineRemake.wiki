@@ -7,6 +7,7 @@ Okay so entities are cool and all but really all they do is store components... 
 So last time we had this mysterious **Position** component. Let's see what that might look like.
 ```c#
 public class Position : IComponent
+{
    public int X { get; set; }
    public int Y { get; set; }
 }
