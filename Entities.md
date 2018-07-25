@@ -12,7 +12,7 @@ Now at this exact moment you're thinking, "Wow. What a waste of time this wiki i
 
 ## Adding Components
 
-Lets say we have a component called **Position**. We want an entity that has a position because why not, so we need to add it to our entity. We can do something like this:
+Lets say we have a component called **Position**. We want an entity that has a position, because why not, so we need to add it to our entity. We can do something like this:
 
 ```c#
 Position pos = new Position(10, 20);
