@@ -8,3 +8,5 @@ An ECS (Entity Component System) is the neato framework that runs behind the sce
 A lot of the ideas for this ECS were based off of:
 - [Entitas](https://github.com/sschmid/Entitas-CSharp)
 - [adizhavo/ECS](https://github.com/adizhavo/ECS)
+
+Up next: [[Entities]]
