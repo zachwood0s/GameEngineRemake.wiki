@@ -1,6 +1,6 @@
 # Intro
 
-The entity is the basic object for an ECS. In some cases an entity is just an index that points to array locations holding components. Not in this ECS. It's not really a _pure_ ECS but its sorta close so I'm gonna keep calling it that. Anyway, in this ECS the entity holds a list of components that it has. You can add, remove, update, and query these components. Lets start with creating an entity.
+The entity is the basic object for an ECS. In some cases an entity is just an index that points to array locations holding components. Not in this ECS. It's not really a _pure_ ECS but its sorta close so I'm gonna keep calling it that. Anyway, in this ECS the entity holds a list of components that it has. You can add, remove, update, and query these components. Without these entities, nothing would happen. So I guess you could say entities are the heroes of this story. Lets start with creating one of our "heroes".
 
 ## Creating an Entity
 
