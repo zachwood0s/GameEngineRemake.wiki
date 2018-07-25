@@ -60,4 +60,15 @@ I'm sure you could figure out what this does but I'm gonna tell you anyway.
 - If we had an entity with components of **Position**, **Texture**, and **Bullet**, would it match? Well of course.
 - If we had an entity with components of **Position**, **Texture**, and **Health**, would it match? Well of course not.
 
-Keep in mind Of<Position> is essentially just a shorter way of saying AllOf(typeof(Position)), meaning that you can chain calls on top of it as well. Okay now onto [[systems]]!
+Keep in mind Of<Position> is essentially just a shorter way of saying AllOf(typeof(Position)), meaning that you can chain calls on top of it as well. 
+
+### Crazy Shit: Filters
+You can add a filter to a matcher. Now what in the hell does that mean? It means if we had a matcher of Position but only wanted to grab entities whose position.X was greater than 100 then we'd need a filter. Here's what that monstrosity of a previous sentence would look like:
+```c#
+new Matcher().Of<Position>().WithFilter(
+    entity => {
+        Position pos = entity.GetComponent<Position>();
+        return pos.X > 100;
+    });
+```
+Cool so if we had a group with that matcher, we _should_ never see an entity in there that has an X position less than or equal to 100. That is of course if we properly called the entities **UpdateComponent** function. The groups and scene are some of the entities friends that I told you about earlier and they'll be sad if they don't here from their ol' entity buddy. And by sad I mean they won't react at all when he changes. Okay now onto [[systems]]!
