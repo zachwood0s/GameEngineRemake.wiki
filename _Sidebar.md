@@ -1,10 +1,9 @@
 **Main**
-- Home
-- Intro
+- [[Home]]
 
 **[[ECS|ECS Home]]**
-- [[Entities|Entities]]
-- Systems
+- [[Entities]]
+- [[Systems]]
 - Components
 - Scenes
 
