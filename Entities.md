@@ -65,7 +65,7 @@ Uh oh... We just threw in some fancy lambdas! Spooky stuff! Pretty much all this
 
 With two+ components:
 ```c#
-entity.UpdateComponent(
+entity.UpdateComponents(
     (Position pos, RandomComponentOne rand1) => 
     { 
         pos.X = 300;
