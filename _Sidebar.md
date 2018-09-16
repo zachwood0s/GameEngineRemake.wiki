@@ -9,8 +9,8 @@
 - [[Scenes]]
 
 **[[Game Core]]**
-- Systems
-- Components
+- [[Animations]]
+- [[Input]]
 
 **Examples**
 - Donut have none
