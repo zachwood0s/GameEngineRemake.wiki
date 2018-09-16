@@ -8,7 +8,7 @@
 - [[Systems]]
 - [[Scenes]]
 
-**Game Core**
+**[[Game Core]]**
 - Systems
 - Components
 
